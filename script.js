@@ -7,7 +7,7 @@
 // alert('Salam, ' + sexs1)
 
 let sexs1 = prompt('Adinizi daxil edin');
-document.write('Salam, mənim adim ' + sexs1);
+document.write('Salam, mənim adim ' + sexs1 + 'dir');
 alert('Salam, ' + sexs1);
 
 let ad='Fidan'
